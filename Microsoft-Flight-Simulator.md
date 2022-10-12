@@ -7,7 +7,7 @@ The Game can be bought on Steam or Microsoft store
 
 # Cool Airplanes (3rd party)
 
-### PMDG 737-800
+## PMDG 737-800
 
 * [Link to airplane](https://pmdg.com/pmdg-737-800-for-microsoft-flight-simulator/)
 
